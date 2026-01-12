@@ -1,0 +1,2 @@
+# XTM.METAMARKET.CRIPTOCURRENCY
+XTM.METAMARKET_Dashboard de Precios de Criptomonedas para TREDING
